@@ -1,0 +1,80 @@
+.popover::before {
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid #e4e4e4;
+  content: '';
+  border-radius: 0;
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  margin-left: -10px;
+}
+
+.popover {
+  display: none;
+  position: absolute;
+  background-color: #e4e4e4;
+  padding: 12px;
+  border-radius: 20px;
+}
+
+.toolPopover {
+  gap: 12px;
+  justify-content: space-around;
+  flex-direction: row;
+  top: -172px;
+  left: -102px;
+  width: max-content;
+}
+
+.toolPopover > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.cursorPreview {
+  margin-left: 4px;
+  margin-top: 4px;
+  height: 100px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #b2b2b2;
+}
+
+.colorsPopover {
+  top: -140px;
+  left: -160px;
+  width: 400px;
+  flex-flow: wrap;
+}
+
+.colorsPopover div {
+  border-radius: 20px;
+}
+
+.sliders {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.colorPicker {
+  margin-left: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sizeItem {
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 2px solid transparent;
+}
+
+.sizeItem[selected] {
+  border-color: blue;
+}

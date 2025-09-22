@@ -1,0 +1,163 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+p {
+  margin: 0;
+}
+
+.footer {
+  display: flex;
+}
+
+.footer .left {
+  display: flex;
+  position: fixed;
+  left: 30px;
+  bottom: 20px;
+}
+
+.footer .right {
+  position: fixed;
+  right: 30px;
+  bottom: 20px;
+}
+
+#clearButton {
+  margin: 0 12px;
+}
+
+#undoButton,
+#redoButton {
+  cursor: not-allowed;
+}
+
+#undoButton[clickable],
+#redoButton[clickable] {
+  cursor: pointer;
+  fill: #9b9a9a !important;
+}
+
+.footer svg,
+.footer img {
+  width: 30px;
+  height: 30px;
+  margin: 0 8px;
+  user-select: none;
+  cursor: pointer;
+}
+
+#content {
+  height: 100%;
+  width: 100%;
+}
+
+#controls {
+  left: 50%;
+  bottom: 20px;
+  padding: 0 20px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+  flex-direction: row;
+  border-radius: 100px;
+  transform: translateX(-50%);
+  background-color: #e4e4e4;
+}
+
+#tools {
+  display: inline-flex;
+  flex-direction: row;
+  align-content: center;
+  height: 100%;
+  user-select: none;
+}
+
+.toolsItem {
+  height: 50px;
+  border-radius: 50%;
+  width: 50px;
+  padding: 5px;
+  position: relative;
+  border: 2px solid transparent;
+  transition: all 0.12s linear;
+}
+
+.toolsItem[selected] {
+  background: #f2fff8;
+}
+
+.toolsItem img {
+  height: 50px;
+  width: 50px;
+  filter: drop-shadow(2px 2px 1px rgba(0, 0, 0, 0.1));
+}
+
+#colors {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  width: 90px;
+  padding: 10px;
+  grid-column-gap: 1px;
+  grid-row-gap: 4px;
+}
+
+#colorsNAShade {
+  display: none;
+  user-select: none;
+  align-items: center;
+  font-size: 24px;
+  justify-content: center;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(225, 225, 225, 0.8);
+  border-radius: 14px;
+  z-index: 1;
+  font-family: monospace;
+}
+
+.colorItem {
+  position: relative;
+  height: 25px;
+  width: 25px;
+  border-radius: 50px;
+  box-sizing: border-box;
+}
+
+.colorItem[selected]::before {
+  content: '';
+  position: absolute;
+  height: 15px;
+  border: 2px solid #e4e4e4;
+  width: 15px;
+  top: 3px;
+  left: 3px;
+  border-radius: 50px;
+}
+
+.colorSwatches {
+  position: relative;
+  box-sizing: border-box;
+  width: 40px;
+  height: 40px;
+  margin: 4px;
+}
+
+.colorSwatches[selected]::before {
+  content: '';
+  position: absolute;
+  height: 28px;
+  border: 3px solid #e4e4e4;
+  width: 28px;
+  top: 3px;
+  left: 3px;
+  border-radius: 50px;
+}
